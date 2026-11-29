@@ -1,5 +1,5 @@
 import Anthropic from '@anthropic-ai/sdk';
-import { decodeToolName, defineProvider, encodeToolName, type Message, type Provider, type SetupIO, type ToolSpec } from 'ai-core';
+import { decodeToolName, defineProvider, encodeToolName, type Message, type Provider, type SetupIO, type ToolSpec } from '@wawjs/ai-core';
 
 type MessageParam = Anthropic.Beta.Messages.BetaMessageParam;
 type ContentBlockParam = Anthropic.Beta.Messages.BetaContentBlockParam;

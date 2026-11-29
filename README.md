@@ -13,10 +13,10 @@ line.
 ## Install
 
 ```bash
-npm install github:IT-Kamianets/ai-anthropic
+npm install @wawjs/ai-anthropic
 ```
 
-Node.js 24, [`ai-core`](https://github.com/IT-Kamianets/ai-core) and the official
+Node.js 24, [`@wawjs/ai-core`](https://github.com/IT-Kamianets/ai-core) and the official
 [`@anthropic-ai/sdk`](https://www.npmjs.com/package/@anthropic-ai/sdk).
 
 ## Credentials
@@ -28,8 +28,8 @@ The SDK finds them by itself, in this order: `ANTHROPIC_API_KEY`, `ANTHROPIC_AUT
 ## Use it
 
 ```ts
-import { createAgent } from 'ai-core';
-import { anthropic } from 'ai-anthropic';
+import { createAgent } from '@wawjs/ai-core';
+import { anthropic } from '@wawjs/ai-anthropic';
 
 const agent = createAgent({ name: 'my-agent', provider: anthropic() });
 await agent.chat();

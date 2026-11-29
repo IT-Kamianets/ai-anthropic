@@ -6,4 +6,4 @@
 export { anthropic, toAnthropicMessages, toAnthropicTools, DEFAULT_MODEL, type AnthropicOptions } from './provider.js';
 
 /** The npm name of this package. */
-export const packageName = 'ai-anthropic';
+export const packageName = '@wawjs/ai-anthropic';

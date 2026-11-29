@@ -1,5 +1,5 @@
 {
-  "name": "ai-anthropic",
+  "name": "@wawjs/ai-anthropic",
   "version": "0.1.0",
   "description": "Claude models through the Anthropic API for AI ITKP agents: streaming chat with tool calls, prompt caching and refusal fallbacks.",
   "license": "MIT",
@@ -40,8 +40,7 @@
     "ai-itkp"
   ],
   "publishConfig": {
-    "access": "public",
-    "provenance": true
+    "access": "public"
   },
   "scripts": {
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
@@ -52,7 +51,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
-    "ai-core": "github:IT-Kamianets/ai-core"
+    "@wawjs/ai-core": "^0.3.0"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { createAgent, defineTool } from 'ai-core';
+import { createAgent, defineTool } from '@wawjs/ai-core';
 import { anthropic, toAnthropicMessages, toAnthropicTools, DEFAULT_MODEL, packageName } from '../dist/index.js';
 import { fakeAnthropic } from './fake-anthropic.js';
 
@@ -16,7 +16,7 @@ const providerFor = (server, extra = {}) => anthropic({ apiKey: server.apiKey, b
 const messageRequests = (server) => server.requests.filter((r) => r.url.startsWith('/v1/messages')).map((r) => r.body);
 
 test('the entry point exports the package name and the default model', () => {
-	assert.equal(packageName, 'ai-anthropic');
+	assert.equal(packageName, '@wawjs/ai-anthropic');
 	assert.equal(DEFAULT_MODEL, 'claude-opus-5-5');
 });
 
