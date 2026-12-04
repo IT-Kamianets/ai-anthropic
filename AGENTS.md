@@ -20,7 +20,7 @@ and error messages work, tested with the real SDK against `test/fake-anthropic.j
 
 - Node.js 24 LTS, TypeScript 7, ESM only. Runtime dependencies: `ai-core`, `@anthropic-ai/sdk`.
 - `npm test` builds and runs `node --test` on `test/**/*.test.js`. CI runs it on every push to `master`.
-- Do not publish, tag or create releases: the owner releases. `ai-core` comes from `github:IT-Kamianets/ai-core`.
+- Published to npm as `@wawjs/ai-anthropic` when the owner asks for a release; no tags or GitHub releases. `ai-core` comes from npm (`^0.3.0 || ^0.4.0`).
 
 ## Rules for this package
 
