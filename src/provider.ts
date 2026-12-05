@@ -106,6 +106,13 @@ export function anthropic(options: AnthropicOptions = {}): Provider {
 		name: 'anthropic',
 		model,
 
+		/** The Claude models this key may use, newest first (the Models API). */
+		async models() {
+			const list: Array<{ id: string; label?: string }> = [];
+			for await (const info of client.models.list({ limit: 100 })) list.push({ id: info.id, ...(info.display_name ? { label: info.display_name } : {}) });
+			return list;
+		},
+
 		async *chat({ system, messages, tools, model: sessionModel, signal }) {
 			const useModel = sessionModel && sessionModel !== 'auto' ? sessionModel : model;
 			const fallbacks = options.fallbacks ?? (FALLBACK_MODELS.has(useModel) ? 'default' : false);

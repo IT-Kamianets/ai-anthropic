@@ -6,7 +6,7 @@ through the Anthropic API, built on the official `@anthropic-ai/sdk`.
 - Framework docs: https://ai.itkamianets.com (architecture, security, all packages)
 - Claude API docs: https://platform.claude.com/docs
 
-Status: 0.1.0. Streaming chat with tool calls, thinking passthrough, prompt caching, refusal fallbacks
+Status: 0.1.2 (lists the key's models through `models()`, the Models API). Streaming chat with tool calls, thinking passthrough, prompt caching, refusal fallbacks
 and error messages work, tested with the real SDK against `test/fake-anthropic.js`.
 
 ## Source map
