@@ -50,7 +50,7 @@
     "prepublishOnly": "npm test"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
+    "@anthropic-ai/sdk": "^1.17.0",
     "@wawjs/ai-core": "^0.4.2"
   },
   "devDependencies": {
