@@ -1,5 +1,11 @@
 # @wawjs/ai-anthropic
 
+## 0.1.5
+
+### Patch Changes
+
+- [#5](https://github.com/IT-Kamianets/ai-anthropic/pull/5) [`9fa761d`](https://github.com/IT-Kamianets/ai-anthropic/commit/9fa761d0009fda708d644a1b7db0465fba7bb61f) Thanks [@CrackerakiUA](https://github.com/CrackerakiUA)! - Uses `@wawjs/ai-core` 0.5.0, so an agent installs one copy of ai-core and tools get the turn's approver (`context.approve`).
+
 ## 0.1.4
 
 ### Patch Changes
