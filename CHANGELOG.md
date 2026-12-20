@@ -1,5 +1,11 @@
 # @wawjs/ai-anthropic
 
+## 0.1.4
+
+### Patch Changes
+
+- [#3](https://github.com/IT-Kamianets/ai-anthropic/pull/3) [`9d27ecf`](https://github.com/IT-Kamianets/ai-anthropic/commit/9d27ecff980ab1b4e96e2d885ee595e9081458c4) Thanks [@CrackerakiUA](https://github.com/CrackerakiUA)! - Dependencies are pinned to exact versions (the versions this release was tested with), so every install of a given version gets the same tree.
+
 ## 0.1.3
 
 ### Patch Changes
