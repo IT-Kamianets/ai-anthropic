@@ -1,6 +1,6 @@
 {
   "name": "@wawjs/ai-anthropic",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Claude models through the Anthropic API for AI ITKP agents: streaming chat with tool calls, prompt caching and refusal fallbacks.",
   "license": "MIT",
   "type": "module",
